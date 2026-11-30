@@ -12,8 +12,8 @@
 ```
 AFREECA는 집단주의가 강하여 social을 0.5으로 두려한다.
 AFREECA에서 가장 가벼운 가중치는 Identity일 것이다.
-가설을 작성할 때
-
+가장 가벼운 가중치인 Identity 이므로 0.15으로 둔다.
+우리가 생각한 가중치는 emotion 0.15/social 0.50/moral 0.20/identity 0.15 (합계: 1.0)
 
 ```
 
