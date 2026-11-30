@@ -10,7 +10,9 @@
 
 ### ① Non-AI 초안 (손으로 먼저 작성)
 ```
-AFREECA는 집단주의가 강하여 social을 0.4으로 두려한다.
+AFREECA는 집단주의가 강하여 social을 0.5으로 두려한다.
+AFREECA에서 가장 가벼운 가중치는 Identity일 것이다.
+
 
 
 
