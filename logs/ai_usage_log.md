@@ -19,19 +19,18 @@ AFREECA에서 가장 가벼운 가중치는 Identity일 것이다.
 
 ### ② AI 프롬프트
 ```
-Hofstede 6차원 관점에서 KOREA의 4프레임(emotion/social/moral/identity)
-가중치를 어떻게 배분하는 것이 가장 타당한가? 근거를 함께 제시하라.
+Hofstede를 참고하여  afreeca의 4가지 프레임 (emotion, social, moral, identity) 가중치를 어떻게 배분하는 것이 가장 타당한지 근거와 함께 제시해줘.
+
 ```
 
 ### ③ AI 응답 요약
 ```
-KOREA는 Long-term Orientation(100)과 Power Distance(60)가 매우 높아
-identity(체면·역할) 축이 social 못지않게 강함. 균형 배분 권장.
+
 ```
 
 ### ④ 최종 채택본
 ```
-social 0.2, identity 0.4, emotion 0.2, moral 0.2
+social 0.4, identity 0.2, emotion 0.15, moral 0.25
 ```
 
 ### ⑤ 판단 근거
