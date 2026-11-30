@@ -41,7 +41,7 @@ social 0.4, identity 0.2, emotion 0.15, moral 0.25
 ### ⑤ 판단 근거
 ```
 Non-AI 초안이 social 축을 과대평가했음을 AI 응답과 Hofstede 지수 재조사로 확인.
-social(0.5 -> 0.4) 조정, identiy(0.15 -> 0.20)으로 조정
+social(0.5 -> 0.4) 조정, identity(0.15 -> 0.20)으로 조정
 ```
 
 ---
