@@ -19,7 +19,8 @@ AFREECA에서 가장 가벼운 가중치는 Identity일 것이다.
 
 ### ② AI 프롬프트
 ```
-Hofstede를 참고하여  afreeca의 4가지 프레임 (emotion, social, moral, identity) 가중치를 어떻게 배분하는 것이 가장 타당한지 근거와 함께 제시해줘.
+Hofstede를 참고하여  afreeca의 4가지 프레임 (emotion, social, moral, identity)
+가중치를 어떻게 배분하는 것이 가장 타당한지 근거와 함께 제시해줘.
 
 ```
 
