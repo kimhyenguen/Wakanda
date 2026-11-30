@@ -10,28 +10,30 @@
 
 ### ① Non-AI 초안 (손으로 먼저 작성)
 ```
-AFREECA는 집단주의가 강하여 social을 0.5으로 두려한다.
-AFREECA에서 가장 가벼운 가중치는 Identity일 것이다.
-가장 가벼운 가중치인 Identity 이므로 0.15으로 둔다.
-우리가 생각한 가중치는 emotion 0.15/social 0.50/moral 0.20/identity 0.15 (합계: 1.0)
+1. AFREECA는 집단주의가 강하여 social을 0.5으로 두려한다.
+2. AFREECA에서 가장 가벼운 가중치는 Identity일 것이다.
+3. 가장 가벼운 가중치인 Identity 이므로 0.15으로 둔다.
+4. 우리가 생각한 가중치는 emotion 0.15/social 0.50/moral 0.20/identity 0.15 (합계: 1.0)
 
 ```
 
 ### ② AI 프롬프트
 ```
-Hofstede를 참고하여  afreeca의 4가지 프레임 (emotion, social, moral, identity)
+1. Hofstede를 참고하여  afreeca의 4가지 프레임 (emotion, social, moral, identity)
 가중치를 어떻게 배분하는 것이 가장 타당한지 근거와 함께 제시해줘.
-afreeca에서 Identity 가중치를 몇으로 둬야할지 정해주고, Identity 가중치가 afreeca에서 가벼운 가중치인지도 알려줘.
+2. afreeca에서 Identity 가중치를 몇으로 둬야할지 정해주고, Identity 가중치가 afreeca에서 가벼운 가중치인지도 알려줘.
 근거도 함께 제시해줘.
 
 ```
 
 ### ③ AI 응답 요약
 ```
+1.
 - 가중치 후보: social 0.35 / identity 0.25 / moral 0.20 / emotion 0.20
 - 근거: Hofstede 사하라 이남 지역 점수(권력거리 71, 개인주의 24 등,
   Oppong 2013의 평균값)를 4프레임에 연결
   (개인주의 낮음 → social, 권력거리 높음 → identity)
+2.
 - Identity 가중치는 가장 가벼운 가중치가 아니다. (가중치 0.20 ~ 0.25 권장)
 - 근거: 사하라 이남 아프리카(Hofstede 개인주의 지수 24점대, Oppong 2013 등 참조)에서의
   정체성은 혈연·부족·공동체 소속으로부터 규정되는 관계적 자아(Ubuntu 철학: "우리가 있기에 내가 있다")이다.
