@@ -21,6 +21,8 @@ AFREECA에서 가장 가벼운 가중치는 Identity일 것이다.
 ```
 Hofstede를 참고하여  afreeca의 4가지 프레임 (emotion, social, moral, identity)
 가중치를 어떻게 배분하는 것이 가장 타당한지 근거와 함께 제시해줘.
+afreeca에서 Identity 가중치를 몇으로 둬야할지 정해주고, Identity 가중치가 afreeca에서 가벼운 가중치인지도 알려줘.
+근거도 함께 제시해줘.
 
 ```
 
@@ -30,6 +32,11 @@ Hofstede를 참고하여  afreeca의 4가지 프레임 (emotion, social, moral, 
 - 근거: Hofstede 사하라 이남 지역 점수(권력거리 71, 개인주의 24 등,
   Oppong 2013의 평균값)를 4프레임에 연결
   (개인주의 낮음 → social, 권력거리 높음 → identity)
+- Identity 가중치는 가장 가벼운 가중치가 아니다. (가중치 0.20 ~ 0.25 권장)
+- 근거: 사하라 이남 아프리카(Hofstede 개인주의 지수 24점대, Oppong 2013 등 참조)에서의
+  정체성은 혈연·부족·공동체 소속으로부터 규정되는 관계적 자아(Ubuntu 철학: "우리가 있기에 내가 있다")이다.
+- 해석: Social과 강하게 연동되므로, Identity를 0.15로 낮추면 집단 내 역할과 소속감이 의사결정에 미치는 영
+  향을 과소평가하게 된다. 
 
 ```
 
