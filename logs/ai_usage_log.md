@@ -26,6 +26,10 @@ Hofstede를 참고하여  afreeca의 4가지 프레임 (emotion, social, moral, 
 
 ### ③ AI 응답 요약
 ```
+- 가중치 후보: social 0.35 / identity 0.25 / moral 0.20 / emotion 0.20
+- 근거: Hofstede 사하라 이남 지역 점수(권력거리 71, 개인주의 24 등,
+  Oppong 2013의 평균값)를 4프레임에 연결
+  (개인주의 낮음 → social, 권력거리 높음 → identity)
 
 ```
 
