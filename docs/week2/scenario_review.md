@@ -2,7 +2,7 @@
 
 > Global AI Ethics Simulator — Week 2 산출물 템플릿
 > © 2026 강송희 교수 · CC BY-NC 4.0
-
+> 
 ---
 
 ## 1. 우리 팀 시나리오 3종 요약
@@ -11,7 +11,6 @@
 |---|---|---|---|
 | S1_홍채  | 디지털 토큰 보상을 대가로 한 홍채 데이터 수집 | 개인 vs 공동체 | 2025 케냐 고등법원 Worldcoin 판결 |
 | S2_CCTV   | 케냐 도시 CCTV 얼굴 인식과 국가 신분 DB 연동 | 안전 vs 자유 | 2021 케냐 고등법원 Huduma Namba 판결 |
-|  |  |  | |
 
 > 실제 JSON 은 `data/scenarios.json` 에 저장, 검증은 `python scripts/validate_scenarios.py`.
 
