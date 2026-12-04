@@ -2,10 +2,10 @@
   "culture": "AFRICA",
   "team": "T1",
   "weights": {
-    "emotion":  0.2,
-    "social":   0.2,
-    "moral":    0.2,
-    "identity": 0.4
+    "emotion":  0.15,
+    "social":   0.4,
+    "moral":    0.25,
+    "identity": 0.2
   },
   "scenarios": [
     {
