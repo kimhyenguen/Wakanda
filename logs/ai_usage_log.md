@@ -10,8 +10,8 @@
 
 ### ① Non-AI 초안 (손으로 먼저 작성)
 ```
-1. AFREECA는 집단주의가 강하여 social을 0.5으로 두려한다.
-2. AFREECA에서 가장 가벼운 가중치는 Identity일 것이다.
+1. AFRICA는 집단주의가 강하여 social을 0.5으로 두려한다.
+2. AFRICA에서 가장 가벼운 가중치는 Identity일 것이다.
 3. 가장 가벼운 가중치인 Identity 이므로 0.15으로 둔다.
 4. 우리가 생각한 가중치는 emotion 0.15/social 0.50/moral 0.20/identity 0.15 (합계: 1.0)
 5. 아프리카 대륙에 많은 나라가 있어서 특정 지역이나 국가의 범위를 좁혀서 가중치를 조절한다.
@@ -20,9 +20,9 @@
 
 ### ② AI 프롬프트
 ```
-1. Hofstede를 참고하여  afreeca의 4가지 프레임 (emotion, social, moral, identity)
+1. Hofstede를 참고하여  africa의 4가지 프레임 (emotion, social, moral, identity)
 가중치를 어떻게 배분하는 것이 가장 타당한지 근거와 함께 제시해줘.
-2. afreeca에서 Identity 가중치를 몇으로 둬야할지 정해주고, Identity 가중치가 afreeca에서 가벼운 가중치인지도 알려줘.
+2. africa에서 Identity 가중치를 몇으로 둬야할지 정해주고, Identity 가중치가 africa에서 가벼운 가중치인지도 알려줘.
 근거도 함께 제시해줘.
 5. 아프리카에 있는 많은 지역, 국가 범위를 좁혀 어떤 국가,지역으로 할지 선정해줘. 또 네가 왜 그렇게 정했는지 근거도 제시해줘.
 
