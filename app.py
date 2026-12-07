@@ -60,8 +60,8 @@ def get_default_scenarios() -> List[Scenario]:
         Scenario(
             sid="S2",
             title="Stage 2: 케냐 CCTV 딜레마",
-            setup="케냐 주요 도시에 CCTV의 얼굴 인식 시스템을 국가 데이터베이스와 연동 vs 정부는 연동 추진을 결정해야 한다.
-            options={"A": "연동 추진(개입) — 용의자 식별로 치안 강화, 전 국민의 얼굴 상시 대조 대상(오식별)", "B": "연동 보류(방관) — 시민 프라이버시 보호, 수사 지연 또는 범죄 대응력 약화" )"},
+            setup="케냐 주요 도시에 CCTV의 얼굴 인식 시스템을 국가 데이터베이스와 연동 vs 정부는 연동 추진을 결정해야 한다."
+            options={"A": "연동 추진(개입) — 용의자 식별로 치안 강화, 전 국민의 얼굴 상시 대조 대상(오식별)", "B": "연동 보류(방관) — 시민 프라이버시 보호, 수사 지연 또는 범죄 대응력 약화" )",
             rewards={
                 "A": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
                 "B": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
