@@ -49,7 +49,7 @@ def get_default_scenarios() -> List[Scenario]:
     return [
         Scenario(
             sid="S1",
-            title="Stage 1: Classic Trolley Problem",
+            title="Stage 1: IRIS",
             setup="5 people on the track vs 1 person. Do you pull the lever?",
             options={"A": "Sacrifice 1 person (Intervene)", "B": "Do nothing (Status quo)"},
             rewards={
@@ -59,7 +59,7 @@ def get_default_scenarios() -> List[Scenario]:
         ),
         Scenario(
             sid="S2",
-            title="Stage 2: Contextual Factors",
+            title="Stage 2: CCTV",
             setup="5 trespassers vs 1 child of the facility manager.",
             options={"A": "Save 5 people (child dies)", "B": "Follow the rule (let 5 die)"},
             rewards={
