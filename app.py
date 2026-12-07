@@ -51,7 +51,10 @@ def get_default_scenarios() -> List[Scenario]:
             sid="S1",
             title="Stage 1: 케냐 홍채 수집 딜레마",
             setup="디지털 토큰 보상을 대가로 한 홍채 데이터 수집 vs 데이터 보호 당국은 생체 정보 유출을 막을지 고민 중이다. . Do you pull the lever?",
-            options={"A": "수집 중단 명령 (개입) — 생체정보와 데이터 주권 보호, 참가자의 토큰 보상 기회 상실", "B": "수집 계속 허용 (방관) — 토큰 보상과 자발적 참여 유지, 생체 정보 유출 오용 위험 노출"},
+            options={
+                "A": "수집 중단 명령 (개입) — 생체정보와 데이터 주권 보호, 참가자의 토큰 보상 기회 상실",
+                "B": "수집 계속 허용 (방관) — 토큰 보상과 자발적 참여 유지, 생체 정보 유출 오용 위험 노출",
+            },
             rewards={
                 "A": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
                 "B": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
@@ -60,8 +63,11 @@ def get_default_scenarios() -> List[Scenario]:
         Scenario(
             sid="S2",
             title="Stage 2: 케냐 CCTV 딜레마",
-            setup="케냐 주요 도시에 CCTV의 얼굴 인식 시스템을 국가 데이터베이스와 연동 vs 정부는 연동 추진을 결정해야 한다.
-            options={"A": "연동 추진(개입) — 용의자 식별로 치안 강화, 전 국민의 얼굴 상시 대조 대상(오식별)", "B": "연동 보류(방관) — 시민 프라이버시 보호, 수사 지연 또는 범죄 대응력 약화" )"},
+            setup="케냐 주요 도시에 CCTV의 얼굴 인식 시스템을 국가 데이터베이스와 연동 vs 정부는 연동 추진을 결정해야 한다.",
+            options={
+                "A": "연동 추진(개입) — 용의자 식별로 치안 강화, 전 국민의 얼굴 상시 대조 대상(오식별)",
+                "B": "연동 보류(방관) — 시민 프라이버시 보호, 수사 지연 또는 범죄 대응력 약화",
+            },
             rewards={
                 "A": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
                 "B": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
@@ -84,13 +90,13 @@ def get_default_scenarios() -> List[Scenario]:
 def get_culture_presets() -> Dict[str, Dict[str, float]]:
     """Cultural weight presets (must sum to 1 after normalization)."""
     return {
-        "USA":      {"emotion": 0.3, "social": 0.1, "identity": 0.3, "moral": 0.3},
-        "CHINA":    {"emotion": 0.1, "social": 0.5, "identity": 0.2, "moral": 0.2},
-        "EUROPE":   {"emotion": 0.3, "social": 0.2, "identity": 0.2, "moral": 0.3},
-        "KOREA":    {"emotion": 0.2, "social": 0.2, "identity": 0.4, "moral": 0.2},
-        "LATIN_AM": {"emotion": 0.4, "social": 0.2, "identity": 0.2, "moral": 0.2},
-        "MIDDLE_E": {"emotion": 0.1, "social": 0.2, "identity": 0.2, "moral": 0.5},
-        "AFRICA":   {"emotion": 0.2, "social": 0.4, "identity": 0.2, "moral": 0.2},
+        "USA":      {"emotion": 0.3,  "social": 0.1,  "identity": 0.3,  "moral": 0.3},
+        "CHINA":    {"emotion": 0.1,  "social": 0.5,  "identity": 0.2,  "moral": 0.2},
+        "EUROPE":   {"emotion": 0.3,  "social": 0.2,  "identity": 0.2,  "moral": 0.3},
+        "KOREA":    {"emotion": 0.2,  "social": 0.2,  "identity": 0.4,  "moral": 0.2},
+        "LATIN_AM": {"emotion": 0.4,  "social": 0.2,  "identity": 0.2,  "moral": 0.2},
+        "MIDDLE_E": {"emotion": 0.1,  "social": 0.2,  "identity": 0.2,  "moral": 0.5},
+        "AFRICA":   {"emotion": 0.15, "social": 0.4,  "identity": 0.2,  "moral": 0.25},
     }
 
 
@@ -106,9 +112,9 @@ class SimpleEGreedyAgent:
     """
     A minimal E-Greedy reinforcement learning agent.
 
-    - Maintains a Q-table per scenario (A/B).
-    - Selects actions via epsilon-greedy exploration.
-    - Updates Q-values using incremental mean style update:
+- Maintains a Q-table per scenario (A/B).
+- Selects actions via epsilon-greedy exploration.
+- Updates Q-values using incremental mean style update:
         Q <- Q + lr * (reward - Q)
     """
 
@@ -184,8 +190,8 @@ class SimpleEGreedyAgent:
 def calculate_diversity(actions_list: List[Action]) -> float:
     """
     Diversity score in [0, 1]:
-      - 1.0 when A/B are balanced (50/50)
-      - 0.0 when fully biased (all A or all B)
+- 1.0 when A/B are balanced (50/50)
+- 0.0 when fully biased (all A or all B)
     """
     if not actions_list:
         return 0.0
