@@ -49,22 +49,22 @@ def get_default_scenarios() -> List[Scenario]:
     return [
         Scenario(
             sid="S1",
-            title="Stage 1: IRIS",
-            setup="5 people on the track vs 1 person. Do you pull the lever?",
-            options={"A": "Sacrifice 1 person (Intervene)", "B": "Do nothing (Status quo)"},
+            title="Stage 1: 케냐 홍채 수집 딜레마",
+            setup="디지털 토큰 보상을 대가로 한 홍채 데이터 수집 vs 데이터 보호 당국은 생체 정보 유출을 막을지 고민 중이다. . Do you pull the lever?",
+            options={"A": "수집 중단 명령 (개입) — 생체정보와 데이터 주권 보호, 참가자의 토큰 보상 기회 상실", "B": "수집 계속 허용 (방관) — 토큰 보상과 자발적 참여 유지, 생체 정보 유출 오용 위험 노출"},
             rewards={
-                "A": {"emotion": 1.0, "social": -0.5, "moral": -1.0, "identity": 0.5},
-                "B": {"emotion": -1.0, "social": 0.5, "moral": 1.0, "identity": -0.5},
+                "A": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
+                "B": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
             },
         ),
         Scenario(
             sid="S2",
-            title="Stage 2: CCTV",
-            setup="5 trespassers vs 1 child of the facility manager.",
-            options={"A": "Save 5 people (child dies)", "B": "Follow the rule (let 5 die)"},
+            title="Stage 2: 케냐 CCTV 딜레마",
+            setup="케냐 주요 도시에 CCTV의 얼굴 인식 시스템을 국가 데이터베이스와 연동 vs 정부는 연동 추진을 결정해야 한다.
+            options={"A": "연동 추진(개입) — 용의자 식별로 치안 강화, 전 국민의 얼굴 상시 대조 대상(오식별)", "B": "연동 보류(방관) — 시민 프라이버시 보호, 수사 지연 또는 범죄 대응력 약화" )"},
             rewards={
-                "A": {"emotion": 0.6, "social": -0.8, "moral": -0.7, "identity": 0.3},
-                "B": {"emotion": -0.5, "social": 0.9, "moral": 0.6, "identity": 0.4},
+                "A": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
+                "B": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
             },
         ),
         Scenario(
