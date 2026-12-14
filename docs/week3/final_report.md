@@ -9,9 +9,9 @@
 
 | 문화권 | seeds | episodes | learning_rate | epsilon_init | epsilon_decay | 실행 로그 |
 |---|---|---|---|---|---|---|
-| KOREA   | 42, 123, 2026, 7777, 31337 | 500 | 0.1 | 0.5 | 0.99 | `logs/experiments/20260726_KOREA_seed42_ep500.csv` |
-| USA     | 42, 123, 2026, 7777, 31337 | 500 | 0.1 | 0.5 | 0.99 | `.../20260726_USA_seed42_ep500.csv` |
-| MIDDLE_E| 42, 123, 2026, 7777, 31337 | 500 | 0.1 | 0.5 | 0.99 | `.../20260726_MIDDLE_E_seed42_ep500.csv` |
+| africa   | 42, 123, 2026, 7777, 31337 | 500 | 0.1 | 0.5 | 0.99 | `logs/experiments/20260726_KOREA_seed42_ep500.csv` |
+
+
 
 ## 2. 핵심 지표 (5개 seed 평균 ± 표준편차)
 
