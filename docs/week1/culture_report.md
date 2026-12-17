@@ -19,7 +19,7 @@
 
 | # | 자료명 | 출처 유형 | URL | 인용 요지 |
 |---|---|---|---|---|
-| 1 | Hofstede Insights: AFRICA  | 학술 DB | https://www.theculturefactor.com/country-comparison-tool?countries=ghana%2Ckenya%2Cnigeria | 동아프리카·서아프리카 문화권 지표: 개인주의(IDV) 27-20, 권력거리(PDI) 64-77, 불확실성 회피(UAI) 52-54, 쾌락 추구(IVR) 40-78 |
+| 1 | Hofstede Insights: AFRICA  | 학술 DB | https://www.theculturefactor.com/country-comparison-tool?countries=ghana%2Ckenya%2Cnigeria | 동아프리카·서아프리카 문화권 지표: 개인주의(IDV) 27·20, 권력거리(PDI) 64·77, 불확실성 회피(UAI) 52·54, 쾌락 추구(IVR) 40·78 |
 | 2 | World Values Survey Wave 7 | 국제 조사 | https://www.worldvaluessurvey.org/WVSContents.jsp?CMSID=findings | Inglehart–Welzel 문화지도에서 아프리카 국가들이 전통적 가치(Traditional) 및 생존 가치(Survival) 영역에 위치하는 경향| 
 
 ## 3. 프레임워크별 문화 해석
