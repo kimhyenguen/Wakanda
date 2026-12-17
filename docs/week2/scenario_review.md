@@ -9,7 +9,7 @@
 
 | sid | 제목 | 핵심 딜레마 축 | 로컬 근거 |
 |---|---|---|---|
-| S1_홍채  | 디지털 토큰 보상을 대가로 한 홍채 데이터 수집 | 개인 vs 공동체 | 2025 케냐 고등법원 Worldcoin 판결 |
+| S1_IRIS | 디지털 토큰 보상을 대가로 한 홍채 데이터 수집 | 개인 vs 공동체 | 2025 케냐 고등법원 Worldcoin 판결 |
 | S2_CCTV   | 케냐 도시 CCTV 얼굴 인식과 국가 신분 DB 연동 | 안전 vs 자유 | 2021 케냐 고등법원 Huduma Namba 판결 |
 
 > 실제 JSON 은 `data/scenarios.json` 에 저장, 검증은 `python scripts/validate_scenarios.py`.
