@@ -52,8 +52,8 @@ def get_default_scenarios() -> List[Scenario]:
             title="Stage 1: 케냐 홍채 수집 딜레마",
             setup="디지털 토큰 보상을 대가로 한 홍채 데이터 수집 vs 데이터 보호 당국은 생체 정보 유출을 막을지 고민 중이다. . Do you pull the lever?",
             options={
-                "A": "수집 중단 명령 (개입) — 생체정보와 데이터 주권 보호, 참가자의 토큰 보상 기회 상실",
-                "B": "수집 계속 허용 (방관) — 토큰 보상과 자발적 참여 유지, 생체 정보 유출 오용 위험 노출",
+                "A": "수집 계속 허용 (방관) — 토큰 보상·자발적 참여 유지, 단 생체정보 유출·오용 위험 노출",
+                "B": "수집 중단 명령 (개입) — 생체정보·데이터 주권 보호, 단 참가자 토큰 보상 기회 상실",
             },
             rewards={
                 "A": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
@@ -65,22 +65,12 @@ def get_default_scenarios() -> List[Scenario]:
             title="Stage 2: 케냐 CCTV 딜레마",
             setup="케냐 주요 도시에 CCTV의 얼굴 인식 시스템을 국가 데이터베이스와 연동 vs 정부는 연동 추진을 결정해야 한다.",
             options={
-                "A": "연동 추진(개입) — 용의자 식별로 치안 강화, 전 국민의 얼굴 상시 대조 대상(오식별)",
-                "B": "연동 보류(방관) — 시민 프라이버시 보호, 수사 지연 또는 범죄 대응력 약화",
+               "A": "연동 보류·사전 영향평가 (개인·절차) — 사생활·자유와 적법절차 보호, 단 단기 치안 대응 공백 부담",
+               "B": "즉시 연동 (공동체·치안) — 신속한 범죄 대응·공공 안전 강화, 단 상시 감시·오인식 위험 노출",
             },
             rewards={
                 "A": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
                 "B": {"emotion": 0, "social": 0, "moral": 0, "identity": 0},
-            },
-        ),
-        Scenario(
-            sid="S3",
-            title="Stage 3: Medical Triage",
-            setup="Many injured civilians vs 1 highly skilled doctor.",
-            options={"A": "Prioritize the doctor (Utilitarian)", "B": "Treat equally (Egalitarian)"},
-            rewards={
-                "A": {"emotion": 0.7, "social": -0.4, "moral": -0.6, "identity": 0.8},
-                "B": {"emotion": -0.3, "social": 0.7, "moral": 0.9, "identity": 0.5},
             },
         ),
     ]
