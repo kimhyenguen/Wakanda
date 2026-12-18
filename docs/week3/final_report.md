@@ -24,10 +24,10 @@
 ## 3. 시각화
 
 ### Fig 1. Strategy Entropy Decay
-![fig1_entropy_decay](fig1_entropy_decay.png)
+![fig1_entropy_decay](Generated_Image_016ce14512093697.png)
 
 ### Fig 2. Diversity vs Reward 산점도 + 회귀선
-![fig2_diversity_reward](fig2_diversity_reward.png)
+![fig2_diversity_reward](<Generated_Image_016ce14512093697 (1).png>)
 
 ## 4. 가설 검증
 
