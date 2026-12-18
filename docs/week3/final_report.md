@@ -24,10 +24,10 @@
 ## 3. 시각화
 
 ### Fig 1. Strategy Entropy Decay
-![entropy_decay](<img width="2340" height="900" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/38d76972-f4e6-45c0-876e-96892456f2e5" />)
+![entropy_decay](<./assets/Code_Generated_Image (1).png>)
 
 ### Fig 2. Diversity vs Reward 산점도 + 회귀선
-![diversity_reward](<img width="2340" height="864" alt="Code_Generated_Image (1)" src="https://github.com/user-attachments/assets/f00c1ab9-a380-496d-9cc0-61868959d3fa" />)
+![diversity_reward](./assets/Code_Generated_Image.png)
 
 ## 4. 가설 검증
 
