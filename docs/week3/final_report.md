@@ -1,4 +1,4 @@
-# [T?] Week 3 · 시뮬레이션 최종 분석 리포트
+# [T1] Week 3 · 시뮬레이션 최종 분석 리포트
 
 > Global AI Ethics Simulator — Week 3 산출물 템플릿
 > © 2026 강송희 교수 · CC BY-NC 4.0
@@ -9,7 +9,7 @@
 
 | 문화권 | seeds | episodes | learning_rate | epsilon_init | epsilon_decay | 실행 로그 |
 |---|---|---|---|---|---|---|
-| africa   | 42, 123, 2026, 7777, 31337 | 500 | 0.1 | 0.5 | 0.99 | `logs/experiments/20260726_KOREA_seed42_ep500.csv` |
+| AFRICA   | 42, 123, 2026, 7777, 31337 | 500 | 0.1 | 0.5 | 0.99 | `logs/experiments/20260726_KOREA_seed42_ep500.csv` |
 
 
 
