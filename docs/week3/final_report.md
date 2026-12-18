@@ -1,4 +1,4 @@
-# [T1] Week 3 · 시뮬레이션 최종 분석 리포트
+# [1팀] Week 3 · 시뮬레이션 최종 분석 리포트
 
 > Global AI Ethics Simulator — Week 3 산출물 템플릿
 > © 2026 강송희 교수 · CC BY-NC 4.0
