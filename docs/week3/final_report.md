@@ -9,7 +9,7 @@
 
 | 문화권 | seeds | episodes | learning_rate | epsilon_init | epsilon_decay | 실행 로그 |
 |---|---|---|---|---|---|---|
-| AFRICA | 42, 123, 2026, 7777, 31337 | 500 | 0.1 | 0.5 | 0.99 | `[{S1,S2}.zip](https://github.com/user-attachments/files/36534045/S1.S2.zip)` |
+| AFRICA | 42, 123, 2026, 7777, 31337 | 500 | 0.1 | 0.5 | 0.99 | `[S1,S2.zip](https://github.com/user-attachments/files/36534045/S1.S2.zip)` |
 
 
 
