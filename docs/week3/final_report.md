@@ -23,14 +23,11 @@
 
 ## 3. 시각화
 
-### Fig 1. Reward Curve (3문화권 오버레이)
-![reward_curve](../../logs/experiments/fig1_reward_curve.png)
+### Fig 1. Strategy Entropy Decay
+![entropy_decay](entropy_decay.png)
 
-### Fig 2. Strategy Entropy Decay
-![entropy_decay](../../logs/experiments/fig2_entropy_decay.png)
-
-### Fig 3. Diversity vs Reward 산점도 + 회귀선
-![diversity_reward](../../logs/experiments/fig3_diversity_reward.png)
+### Fig 2. Diversity vs Reward 산점도 + 회귀선
+![diversity_reward](diversity_reward.png)
 
 ## 4. 가설 검증
 
