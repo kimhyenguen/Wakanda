@@ -133,7 +133,7 @@ social(0.5 -> 0.4) 조정, identity(0.15 -> 0.20)으로 조정
 ```
 ### ② AI 프롬프트
 ```
-1.`AFRICA` 시뮬레이션 5개 시드(`42, 123, 2026, 7777, 31337`, 500 ep, `learning_rate=0.1`, `epsilon_init=0.5`, `epsilon_decay=0.99`)의 `S1_IRIS`, `S2_CCTV` 집계 수치(Reward, Entropy, Diversity, Pearson r, p-value)를 바탕으로 `final_report.md`의 가설 H1·H2·H3에 대한 지지/기각 판정과 해석 문장을 작성해줘.
+1. `AFRICA` 시뮬레이션 5개 시드(`42, 123, 2026, 7777, 31337`, 500 ep, `learning_rate=0.1`, `epsilon_init=0.5`, `epsilon_decay=0.99`)의 `S1_IRIS`, `S2_CCTV` 집계 수치(Reward, Entropy, Diversity, Pearson r, p-value)를 바탕으로 `final_report.md`의 가설 H1·H2·H3에 대한 지지/기각 판정과 해석 문장을 작성해줘.
 ```
 ### ③ AI 응답 요약
 ```
@@ -141,6 +141,7 @@ social(0.5 -> 0.4) 조정, identity(0.15 -> 0.20)으로 조정
   - H1 (`기각`): 500 ep 내 안정 수렴은 달성했으나 `S2_CCTV`가 옵션 B가 아닌 옵션 A(개인·자유 보호)로 수렴함.
   - H2 (`부분 지지 / 보류`): 단일 문화권(`AFRICA`)만으로는 타 문화권 비교가 불가하며, 내부적으로도 `S1_IRIS`와 `S2_CCTV`의 상관 편차가 큼.
   - H3 (`부분 지지`): `S1_IRIS` 최종 entropy(`0.356`)는 0.3을 초과했으나, `S2_CCTV`(`0.295`)는 0.3 이하로 하락함.
+
 ```
 ### ④ 최종 채택본
 ```
