@@ -25,12 +25,12 @@
 ## 3. 시각화
 
 ### Fig 1. Strategy Entropy Decay
-![fig1_entropy_decay](Generated_Image_016ce14512093697.png)
-- 출처 실행: `AFRICA` (`S1_IRIS`, `S2_CCTV`), seeds `42, 123, 2026, 7777, 31337`, 500 ep, `lr=0.1`, `eps_init=0.5`, `eps_decay=0.99`, 로그 `S1.S2.zip`
+![fig1_entropy_decay](Fig1_clean.png)
+- 출처 실행: `AFRICA` (`S1+S2 합동`), seeds `42, 123, 2026, 7777, 31337`, 500 ep, `lr=0.1`, `eps_init=0.5`, `eps_decay=0.99`, 로그 `S1.S2.zip`
 
 ### Fig 2. Diversity vs Reward 산점도 + 회귀선
-![fig2_diversity_reward](<Generated_Image_016ce14512093697 (1).png>)
-- 출처 실행: `AFRICA` (`S1_IRIS`, `S2_CCTV`), seeds `42, 123, 2026, 7777, 31337`, 500 ep, `lr=0.1`, `eps_init=0.5`, `eps_decay=0.99`, 로그 `S1.S2.zip`
+![fig2_diversity_reward](Fig2_clean.png)
+- 출처 실행: `AFRICA` (`S1+S2 합동`), seeds `42, 123, 2026, 7777, 31337`, 500 ep, `lr=0.1`, `eps_init=0.5`, `eps_decay=0.99`, 로그 `S1.S2.zip`
 
 ## 4. 가설 검증
 
