@@ -21,7 +21,7 @@
 |---|---|---|---|---|
 | 1 | Hofstede Insights: AFRICA  | 학술 DB | https://www.theculturefactor.com/country-comparison-tool?countries=ghana%2Ckenya%2Cnigeria | 동아프리카·서아프리카 문화권 지표: 개인주의(IDV) 27·20, 권력거리(PDI) 64·77, 불확실성 회피(UAI) 52·54, 쾌락 추구(IVR) 40·78 |
 | 2 | World Values Survey Wave 7 | 국제 조사 | https://www.worldvaluessurvey.org/WVSContents.jsp?CMSID=findings | Inglehart–Welzel 문화지도에서 아프리카 국가들이 전통적 가치(Traditional) 및 생존 가치(Survival) 영역에 위치하는 경향| 
-| 3 |	Mhlambi (2020), From Rationality to Relationality: Ubuntu as an Ethical and Human Rights Framework for AI Governance| 학술 논문 | (https://carrcenter.hks.harvard.edu/publications/rationality-relationality-ubuntu-ethical-and-human-rights-framework-artificial) | 우분투 AI 거버넌스의 3기둥(사회적 진보·사회적 조화·인간 존엄). 개인을 관계 속 존재로 보는 관점 → social 가중치 최대의 근거| 
+| 3 |	Mhlambi (2020), From Rationality to Relationality: Ubuntu as an Ethical and Human Rights Framework for AI Governance| 학술 논문 | https://cyber.harvard.edu/story/2020-07/rationality-relationality-ubuntu-ethical-and-human-rights-framework-artificial | 우분투 AI 거버넌스의 3기둥(사회적 진보·사회적 조화·인간 존엄). 개인을 관계 속 존재로 보는 관점 → social 가중치 최대의 근거| 
 
 
 ## 3. 프레임워크별 문화 해석
